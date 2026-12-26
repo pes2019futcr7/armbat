@@ -113,6 +113,7 @@ android {
 
     buildTypes {
         release {
+            applicationIdSuffix = ".teclado"
             isMinifyEnabled = false
             signingConfig = signingConfigs.findByName("release")
         }
